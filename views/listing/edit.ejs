@@ -1,0 +1,133 @@
+<% layout("/layout/boilerplate") %>
+
+<div class="row mt-3">
+
+    <div class="col-8 offset-2">
+
+        <h3>Edit your Listing</h3>
+
+        <form encType="multipart/form-data"
+            method="POST"
+            action="/listings/<%= listing._id %>?_method=PUT"
+            class="row g-3 needs-validation"
+            novalidate
+        >
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Title
+                </label>
+
+                <input
+                    name="listing[title]"
+                    value="<%= listing.title %>"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Description
+                </label>
+
+                <textarea
+                    name="listing[description]"
+                    cols="30"
+                    rows="10"
+                    class="form-control"
+                    required
+                ><%= listing.description %></textarea>
+
+            </div>
+            <div class="mb-3">
+                <img src="<%= originalImage %>" alt="listing image" class="img-thumbnail mb-3" width="200px">
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                 New Image
+                </label>
+                <input
+                    name="listing[image]"
+                    value="<%= listing.image %>"
+                    type="file"
+                    class="form-control"
+                    
+                >
+
+            </div>
+
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Location
+                </label>
+
+                <input
+                    name="listing[location]"
+                    value="<%= listing.location %>"
+                    type="text"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+            
+
+
+            <div class="row">
+
+                <div class="mb-3 col-md-8">
+
+                    <label class="form-label">
+                        Country
+                    </label>
+
+                    <input
+                        name="listing[country]"
+                        value="<%= listing.country %>"
+                        type="text"
+                        class="form-control"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="mb-3 col-md-4">
+
+                    <label class="form-label">
+                        Price
+                    </label>
+
+                    <input
+                        name="listing[price]"
+                        value="<%= listing.price %>"
+                        type="number"
+                        class="form-control"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <button class="btn btn-dark edit-btn mt-3 mb-4">
+                Edit
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="/js/script.js"></script>

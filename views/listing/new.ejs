@@ -1,0 +1,158 @@
+<% layout("/layout/boilerplate") %>
+
+<div class="row mt-3">
+
+    <div class="col-8 offset-2">
+
+        <br><br>
+
+        <h3>Create New Listing</h3>
+
+        <form
+            method="POST"
+            action="/listings"
+            class="row g-3 needs-validation" enctype="multipart/form-data"
+            novalidate
+        >
+
+            <!-- TITLE -->
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Title
+                </label>
+
+                <input
+                    name="listing[title]"
+                    placeholder="enter title"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+
+
+            <!-- DESCRIPTION -->
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Description
+                </label>
+
+                <textarea
+                    name="listing[description]"
+                    placeholder="enter description"
+                    cols="30"
+                    rows="10"
+                    class="form-control"
+                    required
+                ></textarea>
+
+            </div>
+
+
+            <!-- LOCATION -->
+
+            <div class="mb-3">
+
+                <label class="form-label">
+                    Location
+                </label>
+
+                <input
+                    name="listing[location]"
+                    placeholder="enter location"
+                    type="text"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+
+            <div class="mb-3">
+
+                <label class="form-label" for="image">
+                    Upload Image 
+                </label>
+
+                <input
+                 name="listing[image]"
+                type="file"
+                    class="form-control"
+                    required
+                >
+
+            </div>
+            <div class="row">
+
+                <!-- COUNTRY -->
+
+                <div class="mb-3 col-md-8">
+
+                    <label class="form-label">
+                        Country
+                    </label>
+
+                    <input
+                        name="listing[country]"
+                        placeholder="enter country"
+                        type="text"
+                        class="form-control"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PRICE -->
+
+                <div class="mb-3 col-md-4">
+
+                    <label class="form-label">
+                        Price
+                    </label>
+
+                    <input
+                        name="listing[price]"
+                        placeholder="enter price"
+                        type="number"
+                        class="form-control"
+                        required
+                    >
+
+                </div>
+
+            </div>
+            <div class="mb-3">
+                <label class="form-label">
+                    Category
+                    </label>
+                    <select name="listing[category]" class="form-control">
+                        <option>Trending</option>
+                        <option>Iconic Cities</option>
+                        <option>Beach</option>
+                        <option>Nature</option>
+                        <option>Camping</option>
+                        <option>Snow</option>
+                        <option>Historical</option>
+                        <option>Island</option>
+                        <option>Castles</option>
+                        <option>Amazing Pools</option>
+                        <option>Domes</option>
+                    </select>
+            </div>
+
+
+            <button class="btn btn-dark add-btn mt-3">
+                Add
+            </button>
+
+            <br><br>
+
+        </form>
+
+    </div>
+
+</div>
